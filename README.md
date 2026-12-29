@@ -1,43 +1,38 @@
-# 📊 Engineering & Data Dashboard
+![Ana Clécia - Engineering Data Dashboard](assets/banner.svg)
 
-### ANA CLÉCIA | ENGINEERING · DATA · DEVELOPMENT
+# Olá! Seja bem-vindo(a) ao meu GitHub! 👋
 
-Projeto desenvolvido em Python para consultar, organizar e visualizar informações públicas de um perfil do GitHub.
+Sou Engenheira de Produção e estudante de Análise e Desenvolvimento de Sistemas (ADS).
 
-## 🎯 Objetivo
+Atuo na área de Engenharia de Processos, com experiência em análise de custos, indicadores de produtividade, melhoria contínua e otimização de processos industriais.
 
-Integrar conhecimentos de Engenharia de Produção, Análise de Dados e Desenvolvimento de Software para transformar dados em informações visuais.
+Atualmente, estou direcionando minha trajetória para a tecnologia e o desenvolvimento de software, buscando integrar conhecimentos de engenharia e programação para criar soluções eficientes e automatizar processos.
 
-## 🛠️ Tecnologias utilizadas
+## 🎯 Objetivo profissional
+
+Unir Engenharia e Tecnologia para desenvolver soluções que otimizem processos, automatizem atividades e transformem dados em informações estratégicas.
+
+## 💻 Tecnologias e ferramentas
 
 - Python
-- Requests
-- Pandas
-- Matplotlib
+- SQL
 - Git e GitHub
+- Power BI
+- Excel
 
-## 📈 Funcionalidades
+## 📚 Atualmente estudando
 
-- Consulta de dados públicos da API do GitHub.
-- Identificação de repositórios.
-- Análise de linguagens de programação.
-- Geração de gráficos com Python.
+- Lógica de programação
+- Desenvolvimento de software
+- Banco de dados
+- Automação com Python
 
-## 📂 Estrutura do projeto
+## 🌱 Minha jornada
 
-```text
-engineering-data-dashboard/
-├── assets/
-├── dashboard/
-├── data/
-├── main.py
-└── README.md
-```
+Acredito que a tecnologia é uma ferramenta poderosa para resolver problemas e transformar ideias em soluções.
 
-## 🚀 Desenvolvimento
-
-Este projeto está em desenvolvimento e faz parte da minha jornada de aprendizado em programação, análise de dados e automação.
+Este espaço representa minha evolução na área de tecnologia, meus aprendizados e meus projetos.
 
 ---
 
-**Ana Clécia**
+**Engineering · Data · Development**
