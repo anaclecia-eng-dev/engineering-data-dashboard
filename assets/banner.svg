@@ -1,0 +1,23 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102B52"/>
+      <stop offset="1" stop-color="#1769AA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+
+  <circle cx="1050" cy="60" r="180" fill="#FFFFFF" opacity="0.06"/>
+  <circle cx="1100" cy="260" r="130" fill="#FFFFFF" opacity="0.08"/>
+
+  <path d="M760 0 L900 300 M900 0 L1040 300 M1040 0 L1180 300" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2"/>
+
+  <text x="75" y="112" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="48" font-weight="bold">ANA CLÉCIA</text>
+
+  <text x="78" y="165" fill="#B9DCFF" font-family="Arial, sans-serif" font-size="25" font-weight="600">ENGINEERING · DATA · DEVELOPMENT</text>
+
+  <rect x="78" y="195" width="75" height="5" rx="2.5" fill="#69B7FF"/>
+
+  <text x="78" y="240" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="19">Engenharia de Produção | Dados | Software</text>
+</svg>
